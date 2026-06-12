@@ -1,0 +1,258 @@
+
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Untitled Document</title>
+	<link href="styles/dinhdang.css" type="text/css" rel="stylesheet">
+	<script src="scripts/taitrang.js" type="text/javascript"></script>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font
+								 -awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+	<div class="topbar">
+    <i class="fa-solid fa-clock"></i> Thời gian làm việc: 1/365 day | Hotline hỗ trợ: 2000 XXXX&nbsp; </div>
+
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-ship"></i>
+            <h2>KIM THANH Logistics</h2>
+        </div>
+
+      <nav>
+           <header>
+    <div class="logo">
+        <i class="fa-solid fa-ship"></i> <h2>KIM THANH Logistics</h2>
+    </div>
+
+    <nav class="main-menu">
+        <a href="#" class="active">Trang chủ</a>
+        <a href="#">Vận Tải <i class="fa-solid fa-caret-down"></i></a>
+        <a href="#">Vận Tải Đường Biển</a>
+        <a href="#">Vận Tải Hàng Không</a>
+        <a href="#">Vận Tải Đường Bộ</a>
+        <a href="#">Góp ý</a>
+    </nav>
+
+    <div class="icons">
+        <div class="order-track">
+            <i class="fa-solid fa-boxes-stacked"></i>
+            <span class="order-count">0</span>
+        </div>
+        <button class="login-btn">Hệ Thống</button>
+    </div>
+</header>
+      </nav>
+
+        <div class="icons">
+            <i class="fa-solid fa-magnifying-glass" title="Tìm kiếm"></i>
+            <div class="order-track" onclick="gotoBooking()" title="Đơn hàng yêu cầu">
+                <i class="fa-solid fa-boxes-stacked"></i>
+                <div class="order-count" id="orderCount">0</div>
+            </div>
+            <button class="login-btn" onclick="gotoBooking()">Hệ Thống</button>
+        </div>
+    </header>
+
+<section id="home" class="banner">
+        <div class="banner-content">
+            <h1>Giải Pháp Vận Tải Toàn Cầu</h1>
+            <p>Nhanh chóng - An toàn - Tối ưu chi phí cho chuỗi cung ứng của bạn</p>
+            <button onclick="goServices()">Khám phá dịch vụ</button>
+        </div>
+</section>
+
+<div class="features">
+        <div class="feature-box">
+            <i class="fa-solid fa-truck-fast"></i>
+            <h3>Vận chuyển nhanh</h3>
+            <p>Đảm bảo đúng tiến độ cam kết</p>
+        </div>
+        <div class="feature-box">
+            <i class="fa-solid fa-shield-halved"></i>
+            <h3>Bảo hiểm 100%</h3>
+            <p>An toàn tuyệt đối cho hàng hóa</p>
+        </div>
+        <div class="feature-box">
+            <i class="fa-solid fa-globe"></i>
+            <h3>Mạng lưới rộng</h3>
+            <p>Kết nối hơn 200 quốc gia</p>
+        </div>
+</div>
+
+    <section id="sea-freight">
+        <h2 class="title">⚓ Vận Tải Đường Biển</h2>
+        <p class="subtitle">Giải pháp tối ưu chi phí cho các kiện hàng lớn, hàng nguyên container (FCL) và hàng lẻ (LCL).</p>
+        <div class="products">
+            <div class="card">
+              <img src="image/b58f17232c003aa6ac9c61c42323866a.jpg" alt="Hàng nguyên container">
+                <div class="content">
+                    <h3>Vận Chuyển FCL (Nguyên Container)</h3>
+                    <p>Phù hợp cho doanh nghiệp có khối lượng hàng lớn, độc quyền không gian container để tối ưu độ an toàn.</p>
+                    <div class="price"><i class="fa-solid fa-tag"></i> Giá tốt theo tuyến</div>
+                    <button class="buy" onclick="addOrder()">Yêu cầu tư vấn tuyến này</button>
+                </div>
+            </div>
+            <div class="card">
+                <img src="image/0819bd2a262765ebc497725b0721daea.jpg" alt="Hàng lẻ ghép container">
+                <div class="content">
+                    <h3>Vận Chuyển LCL (Hàng Lẻ Ghép)</h3>
+                    <p>Tiết kiệm chi phí tối đa cho các kiện hàng nhỏ bằng cách gom hàng chung container với các chủ hàng khác.</p>
+                    <div class="price"><i class="fa-solid fa-tag"></i> Tính theo CBM / Khối</div>
+                    <button class="buy" onclick="addOrder()">Yêu cầu tư vấn tuyến này</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="air-freight" style="background-color: #fff;">
+        <h2 class="title">✈️ Vận Tải Hàng Không</h2>
+        <p class="subtitle">Dịch vụ hỏa tốc dành cho hàng hóa cần thời gian giao hàng khẩn cấp và giá trị cao.</p>
+        <div class="products">
+            <div class="card">
+              <img src="image/225f4d17aa8a81f488d0794c0e4fdb80.jpg" alt="Vận chuyển hàng không">
+                <div class="content">
+                    <h3>Hàng Không Hỏa Tốc (Air Express)</h3>
+                    <p>Thời gian vận chuyển từ 1-3 ngày làm việc. Đi kèm dịch vụ thông quan trọn gói tại các sân bay quốc tế.</p>
+                    <div class="price"><i class="fa-solid fa-bolt"></i> Thời gian: 24h - 72h</div>
+                    <button class="buy" onclick="addOrder()">Yêu cầu tư vấn tuyến này</button>
+                </div>
+            </div>
+            <div class="card">
+                <img src="image/ba2cae2265acaf78d3358fc5e3e4e96a.jpg" alt="Hàng hóa đặc biệt">
+                <div class="content">
+                    <h3>Vận Chuyển Hàng Đặc Biệt</h3>
+                    <p>Đáp ứng tiêu chuẩn nghiêm ngặt cho hàng giá trị cao, linh kiện điện tử nhạy cảm hoặc hàng có hạn sử dụng ngắn.</p>
+                    <div class="price"><i class="fa-solid fa-shield"></i> Tiêu chuẩn quốc tế</div>
+                    <button class="buy" onclick="addOrder()">Yêu cầu tư vấn tuyến này</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="road-freight">
+        <h2 class="title">🚛 Vận Tải Đường Bộ & Nội Địa</h2>
+        <p class="subtitle">Hệ thống xe tải, xe đầu kéo đa tải trọng phân phối hàng hóa nội địa xuyên suốt.</p>
+        <div class="products">
+            <div class="card">
+              <img src="image/d92effc80b2ae50709ae3af40d7b7439.jpg" alt="Vận tải đường bộ">
+                <div class="content">
+                    <h3>Vận Chuyển Tuyển Bắc - Nam</h3>
+                    <p>Lịch trình xe chạy cố định hàng ngày, kết nối kho vận các tỉnh thành dọc tuyến quốc lộ 1A.</p>
+                    <div class="price"><i class="fa-solid fa-truck"></i> Đa dạng tải trọng</div>
+                    <button class="buy" onclick="addOrder()">Yêu cầu tư vấn tuyến này</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<section id="booking-section">
+        <div class="account-container">
+            
+            <div class="form-box">
+                <h2>Đăng Nhập Hệ Thống</h2>
+                <div class="form-group">
+                    <label for="login-user">Mã doanh nghiệp / Tên đăng nhập:</label>
+                    <input type="text" id="login-user" placeholder="Nhập username hoặc mã KH">
+                </div>
+                <div class="form-group">
+                    <label for="login-pass">Mật khẩu:</label>
+                    <input type="password" id="login-pass" placeholder="Nhập mật khẩu">
+                </div>
+                <button class="submit-btn" onclick="login()">Đăng nhập tracking</button>
+            </div>
+
+            <div class="form-box">
+                <h2>Yêu Cầu Báo Giá / Ký Gửi</h2>
+                <form id="registerForm" onsubmit="register(event)">
+                    
+                    <div class="form-group">
+                        <label for="reg-user">Tên doanh nghiệp / Người gửi (Textbox):</label>
+                        <input type="text" id="reg-user" required placeholder="Nhập tên công ty hoặc cá nhân...">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="reg-pass">Mã bưu chính / Mã bảo mật đơn (Password):</label>
+                        <input type="password" id="reg-pass" required placeholder="Tạo mật khẩu để tra cứu đơn...">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Phương thức vận chuyển yêu cầu (Radio):</label>
+                        <div class="radio-group">
+                            <input type="radio" id="sea" name="transport" value="Đường biển" checked>
+                            <label for="sea">Đường biển</label>
+                            <input type="radio" id="air" name="transport" value="Đường hàng không">
+                            <label for="air">Đường hàng không</label>
+                            <input type="radio" id="road" name="transport" value="Đường bộ">
+                            <label for="road">Đường bộ</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="reg-city">Tuyến vận chuyển chính (Combobox):</label>
+                        <select id="reg-city">
+                            <option value="Quốc tế - Việt Nam">Quốc tế -> Việt Nam</option>
+                            <option value="Việt Nam - Quốc tế">Việt Nam -> Quốc tế</option>
+                            <option value="Nội địa Bắc Nam">Nội địa (Bắc -> Nam)</option>
+                            <option value="Nội địa vùng ven">Nội địa (Vũng Tàu / Đồng Nai / HCM)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="reg-note">Thông tin chi tiết hàng hóa (Loại hàng, CBM, Kgs) (Textarea):</label>
+                        <textarea id="reg-note" rows="3" placeholder="Ví dụ: 10 kiện hàng linh kiện máy tính, nặng 500kg, kích thước..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="agree" required>
+                            <label for="agree">Tôi cam kết hàng hóa hợp pháp theo quy định bưu chính (Checkbox)</label>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Gửi yêu cầu báo giá</button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p><strong>Bloom Logistics Co., Ltd</strong></p>
+        <p>Họ tên: Trần Hữu Trọng | CD25tkd | Trụ sở chính: 123 Đường&nbsp; Paster , TP.&nbsp; HCM| SĐT: 0123.456.789</p>
+        <p>Website đối tác liên kết: <a href="https://truongnamlogistics.com/" target="_blank">doitacuytin.com</a></p>
+    </footer>
+	</footer>
+
+    <div class="chat-icon" onclick="toggleChat()">
+        <i class="fa-solid fa-comments"></i>
+    </div>
+
+    <div class="chat-container" id="chatBox">
+        <div class="chat-header">
+            <div class="bot-info">
+                <i class="fa-solid fa-robot"></i>
+                <div>
+                    <h4>Bloom Bot Assistant</h4>
+                    <p><span class="status-dot"></span> Đang trực tuyến</p>
+                </div>
+            </div>
+            <i class="fa-solid fa-xmark close-chat" onclick="toggleChat()"></i>
+        </div>
+        
+        <div class="chat-messages" id="chatMessages">
+            <div class="message bot-message">
+                Xin chào! Tôi là Trợ lý ảo của Trongdtrai Logistics. Bạn cần tư vấn về tuyến vận chuyển, giá cả hay loại hàng hóa nào ạ?
+            </div>
+        </div>
+        
+        <div class="chat-input-area">
+            <input type="text" id="chatInput" placeholder="Nhập câu hỏi của bạn (giá cả, cước phí...)" onkeypress="checkEnter(event)">
+            <button onclick="sendMessage()"><i class="fa-solid fa-paper-plane"></i></button>
+        </div>
+    </div>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</body>
+
+</html>
